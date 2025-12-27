@@ -2,22 +2,14 @@
 # This file is subject to the license terms in the LICENSE file
 # found in the top-level directory of this distribution.
 
+include(FetchContent)
+
 # get Catch
-if(NOT EXISTS ${CMAKE_CURRENT_BINARY_DIR}/catch.hpp)
-    file(DOWNLOAD
-         https://raw.githubusercontent.com/catchorg/Catch2/master/single_include/catch2/catch.hpp
-         ${CMAKE_CURRENT_BINARY_DIR}/catch.hpp
-         STATUS status
-         LOG log)
-
-    list(GET status 0 status_code)
-    list(GET status 1 status_string)
-
-    if(NOT status_code EQUAL 0)
-        message(FATAL_ERROR "error downloading catch: ${status_string}"
-                "${log}")
-    endif()
-endif()
+FetchContent_Declare(
+Catch2
+GIT_REPOSITORY https://github.com/catchorg/Catch2.git
+GIT_TAG v2.13.9)
+FetchContent_MakeAvailable(Catch2)
 
 # unit tests
 set(tests
@@ -68,5 +60,7 @@ target_compile_options(foonathan_array_test PUBLIC
                        # disable truncating to bool even though there is a cast warning
                        $<$<CXX_COMPILER_ID:MSVC>:
                        /WX /W4 /D_SCL_SECURE_NO_WARNINGS /wd4127 /wd4800>)
+
+target_link_libraries(foonathan_array_test PUBLIC Catch2::Catch2)
 
 add_test(NAME test COMMAND foonathan_array_test)
