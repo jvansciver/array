@@ -4,7 +4,7 @@
 
 #include <foonathan/array/array_view.hpp>
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 using namespace foonathan::array;
 

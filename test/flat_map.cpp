@@ -4,7 +4,7 @@
 
 #include <foonathan/array/flat_map.hpp>
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 #include "equal_checker.hpp"
 #include "leak_checker.hpp"

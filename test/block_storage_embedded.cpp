@@ -4,7 +4,7 @@
 
 #include <foonathan/array/block_storage_embedded.hpp>
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 #include "block_storage_algorithm.hpp"
 

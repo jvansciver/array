@@ -10,7 +10,7 @@
 
 #include <foonathan/array/block_storage_algorithm.hpp>
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 #include "leak_checker.hpp"
 

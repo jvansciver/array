@@ -4,7 +4,7 @@
 
 #include <foonathan/array/input_view.hpp>
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 #include <foonathan/array/block_storage_algorithm.hpp>
 #include <foonathan/array/block_storage_new.hpp>

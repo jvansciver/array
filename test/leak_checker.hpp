@@ -5,7 +5,7 @@
 #ifndef FOONATHAN_ARRAY_LEAK_CHECKER_HPP_INCLUDED
 #define FOONATHAN_ARRAY_LEAK_CHECKER_HPP_INCLUDED
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 namespace
 {

@@ -4,7 +4,7 @@
 
 #include <foonathan/array/block_storage_sbo.hpp>
 
-#include <catch.hpp>
+#include <catch2/catch.hpp>
 
 #include <foonathan/array/block_storage_new.hpp>
 #include <foonathan/array/block_storage_heap_sbo.hpp>
